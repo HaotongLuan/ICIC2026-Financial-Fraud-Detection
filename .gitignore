@@ -1,0 +1,33 @@
+# Paper and document files
+*.doc
+*.docx
+*.docm
+*.pdf
+*.pptx
+
+# Old experiment versions
+experiment_v4.py
+experiment_v5.py
+experiment_v5_new.py
+experiment_v6.py
+experiment_v7.py
+experiment_v8.py
+
+# Poster and presentation
+icic poster*
+画图1.pptx
+
+# Root-level figures (results have their own copies)
+fig*.png
+
+# Images folder
+图片/
+
+# IDE
+.idea/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+.env
